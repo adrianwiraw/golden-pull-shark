@@ -7,3 +7,4 @@
 - [ ] tinjau tessera @ 2026-12-26 18:24
 - [ ] tinjau signal @ 2026-12-26 20:00
 - [ ] tinjau delta @ 2026-12-26 20:16
+- [ ] tinjau vector @ 2026-12-26 22:09
