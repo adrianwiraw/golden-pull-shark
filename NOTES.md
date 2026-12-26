@@ -6,3 +6,4 @@
 - [ ] tinjau atlas @ 2026-12-26 13:01
 - [ ] tinjau tessera @ 2026-12-26 18:24
 - [ ] tinjau signal @ 2026-12-26 20:00
+- [ ] tinjau delta @ 2026-12-26 20:16
