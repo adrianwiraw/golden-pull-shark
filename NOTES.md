@@ -4,3 +4,4 @@
 - [ ] tinjau ember @ 2026-12-25 17:01
 - [ ] tinjau vector @ 2026-12-26 09:16
 - [ ] tinjau atlas @ 2026-12-26 13:01
+- [ ] tinjau tessera @ 2026-12-26 18:24
